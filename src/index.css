@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+@import "tailwindcss";
+
+:root {
+  --pk-red: #ff0000;
+  --pk-white: #f8f8f8;
+  --pk-dark: #212121;
+  --pk-blue: #3b4cca;
+  --pk-yellow: #ffde00;
+  --pixel-shadow: 4px 4px 0px var(--pk-dark);
+  font-family: 'Press Start 2P', system-ui, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: var(--pk-dark);
+  background-color: var(--pk-dark);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: none; /* Crucial for pixel art crispness */
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  /* display: flex; Removed to allow full width flow */
+  /* place-items: start; Removed */
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #55a1d6; /* Gameboy-ish screen background color or generic retro bg */
+  background-image: 
+    linear-gradient(#00000010 1px, transparent 1px),
+    linear-gradient(90deg, #00000010 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: var(--pk-dark);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--pk-red);
+  border: 2px solid var(--pk-white);
+}
